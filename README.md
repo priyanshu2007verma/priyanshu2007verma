@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/boot-sequence-static.svg" />
-  <img src="./assets/profile/boot-sequence.gif" width="100%" alt="Animated green terminal profile of Priyanshu Verma: AI and data science student, software developer and builder." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./boot-sequence-static.svg" />
+  <img src="./boot-sequence.gif" width="100%" alt="Animated green terminal profile of Priyanshu Verma: AI and data science student, software developer and builder." />
 </picture>
 
 # Hey, I'm Priyanshu.
@@ -35,8 +35,8 @@ I'm a student interested in artificial intelligence, data science and software e
 ## > current_focus
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/build-loop-static.svg" />
-  <img src="./assets/profile/build-loop.gif" width="100%" alt="Learn, build, break, fix, ship, and repeat — animated development cycle." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./build-loop-static.svg" />
+  <img src="./build-loop.gif" width="100%" alt="Learn, build, break, fix, ship, and repeat — animated development cycle." />
 </picture>
 
 ```text
@@ -157,7 +157,7 @@ Exploring Python, SQL, analytics, data visualization and extracting useful insig
 ## > public_event_feed
 
 <a href="https://github.com/priyanshu2007verma?tab=overview">
-  <img src="./assets/profile/activity-ticker.svg" width="100%" alt="Recent public GitHub repository activity" />
+  <img src="./activity-ticker.svg" width="100%" alt="Recent public GitHub repository activity" />
 </a>
 
 <sub>Updated periodically by the optional profile workflow. Public events only; the feed may be delayed. No private repository data or commit messages are included.</sub>
@@ -166,7 +166,7 @@ Exploring Python, SQL, analytics, data visualization and extracting useful insig
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/roadmap-static.svg" />
-  <img src="./assets/profile/roadmap.gif" width="100%" alt="Animated overview of learning milestones for 2026 through 2030; these are goals, not achievements." />
+  <img src="./roadmap.gif" width="100%" alt="Animated overview of learning milestones for 2026 through 2030; these are goals, not achievements." />
 </picture>
 
 ```text
