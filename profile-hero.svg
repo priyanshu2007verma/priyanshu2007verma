@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">Priyanshu Verma — Build things that matter</title>
+  <desc id="desc">Dark engineering-inspired banner with a lime accent and an abstract connected system.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101b28"/><stop offset="0.58" stop-color="#080e16"/><stop offset="1" stop-color="#0b151d"/></linearGradient>
+    <linearGradient id="beam" x1="0%" x2="100%"><stop stop-color="#d8ff63" stop-opacity=".02"/><stop offset="1" stop-color="#d8ff63" stop-opacity=".85"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#d8ff63" stop-opacity=".13"/><stop offset="1" stop-color="#d8ff63" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9db2ca" stroke-opacity=".07"/></pattern>
+    <style>
+      .flow { stroke-dasharray: 5 12; animation: flow 9s linear infinite; }
+      .ping { transform-box: fill-box; transform-origin: center; animation: ping 4s ease-out infinite; }
+      @keyframes flow { to { stroke-dashoffset: -136; } }
+      @keyframes ping { 0%,100% { opacity:.4; transform:scale(1); } 50% { opacity:.85; transform:scale(1.14); } }
+      @media (prefers-reduced-motion: reduce) { .flow, .ping { animation:none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1278" height="438" rx="26" fill="url(#bg)" stroke="#2b3c4a" stroke-width="2"/>
+  <clipPath id="cl"><rect x="2" y="2" width="1276" height="436" rx="25"/></clipPath>
+  <g clip-path="url(#cl)">
+    <rect width="1280" height="440" fill="url(#grid)"/>
+    <circle cx="1045" cy="225" r="290" fill="url(#halo)"/>
+    <path d="M748 0V440" stroke="#90a4b8" stroke-opacity=".17" stroke-dasharray="4 9"/>
+    <path d="M0 350H748" stroke="#90a4b8" stroke-opacity=".14"/>
+    <rect x="0" width="7" height="440" fill="#d8ff63"/>
+    <g fill="none" stroke="#233b47" stroke-width="1">
+      <circle cx="1014" cy="230" r="154"/><circle cx="1014" cy="230" r="111"/><circle cx="1014" cy="230" r="70"/>
+      <path d="M860 230H1168M1014 76V384"/>
+      <path d="M905 121L1123 339M1123 121L905 339" stroke-dasharray="4 9"/>
+    </g>
+    <g fill="none" stroke="#94aeb4" stroke-opacity=".46" stroke-width="2">
+      <path d="M841 139H908L987 218M1149 98H1107L1040 209M1157 325H1101L1043 253M839 327H927L989 252"/>
+      <path d="M1014 76V192M1014 268V384"/>
+    </g>
+    <g fill="none" stroke="#d8ff63" stroke-width="2" class="flow">
+      <path d="M841 139H908L987 218M1149 98H1107L1040 209M1157 325H1101L1043 253M839 327H927L989 252"/>
+    </g>
+    <g fill="#13242c" stroke="#78909e" stroke-width="1.5">
+      <rect x="795" y="121" width="92" height="36" rx="7"/>
+      <rect x="1105" y="80" width="88" height="36" rx="7"/>
+      <rect x="1112" y="307" width="96" height="36" rx="7"/>
+      <rect x="793" y="309" width="92" height="36" rx="7"/>
+    </g>
+    <g font-family="monospace" font-size="15" text-anchor="middle" fill="#d9e3e7" font-weight="bold">
+      <text x="841" y="144">DATA</text><text x="1149" y="103">AI/ML</text><text x="1160" y="330">SYSTEMS</text><text x="839" y="332">CODE</text>
+    </g>
+    <g class="ping">
+      <circle cx="1014" cy="230" r="44" fill="#d8ff63" fill-opacity=".10" stroke="#d8ff63" stroke-opacity=".55"/>
+    </g>
+    <path d="M1014 190L1049 210V250L1014 270L979 250V210Z" fill="#142820" stroke="#d8ff63" stroke-width="2"/>
+    <path d="M993 230L1008 215M1008 215L1008 245M1012 230H1033M1022 220L1033 230L1022 240" stroke="#d8ff63" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g fill="#d8ff63">
+      <circle cx="1014" cy="76" r="3"/><circle cx="1014" cy="384" r="3"/>
+      <circle cx="908" cy="139" r="3"/><circle cx="1107" cy="98" r="3"/><circle cx="1101" cy="325" r="3"/><circle cx="927" cy="327" r="3"/>
+    </g>
+    <g font-family="monospace" font-size="15" letter-spacing="1">
+      <circle cx="56" cy="51" r="4" fill="#d8ff63"/>
+      <text x="70" y="56" fill="#d8ff63">BUILDING IN PUBLIC</text>
+      <text x="1216" y="411" text-anchor="end" fill="#8aa5b4">LEARN • BUILD • SHIP</text>
+    </g>
+    <g font-family="DejaVu Sans,Arial,sans-serif">
+      <text x="55" y="142" font-size="61" fill="#f3f7fb" font-weight="700" letter-spacing="-2.8">Priyanshu</text>
+      <text x="55" y="204" font-size="61" fill="#f3f7fb" font-weight="700" letter-spacing="-2.8">Verma<tspan fill="#d8ff63">.</tspan></text>
+      <text x="57" y="261" fill="#a0b5c5" font-size="22">AI &amp; data science • software development</text>
+      <text x="57" y="301" fill="#eef3f5" font-size="25" font-weight="500">Build things that matter.</text>
+    </g>
+    <g font-family="monospace" font-size="16">
+      <text x="56" y="391" fill="#a6b6c2">git commit -m</text>
+      <text x="210" y="391" fill="#d8ff63">"ship something useful"</text>
+      <rect x="449" y="377" width="10" height="19" rx="1" fill="#d8ff63"/>
+    </g>
+  </g>
+</svg>

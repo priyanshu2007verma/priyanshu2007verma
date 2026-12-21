@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 345" role="img" aria-labelledby="title desc">
+<title id="title">BS IITJ Community Bot — system overview</title>
+<desc id="desc">Conceptual architecture: Discord commands connect to a modular TypeScript core, which connects to PostgreSQL and a React dashboard.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111d29"/><stop offset="1" stop-color="#080f16"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#9cb1c3" opacity=".085"/></pattern>
+  <marker id="arr" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#9ad8c6"/></marker>
+  <style>.trace{stroke-dasharray:5 9;animation:trace 5s linear infinite}@keyframes trace{to{stroke-dashoffset:-70}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style>
+</defs>
+<rect x="1" y="1" width="1098" height="343" rx="22" fill="url(#bg)" stroke="#31414b" stroke-width="2"/>
+<rect x="2" y="2" width="1096" height="341" rx="21" fill="url(#dots)"/>
+<g font-family="monospace" font-size="16" letter-spacing="1.2">
+ <text x="32" y="37" fill="#d8ff63">PROJECT SPOTLIGHT</text>
+ <text x="1068" y="37" fill="#92abb9" text-anchor="end">SYSTEM OVERVIEW</text>
+</g>
+<text x="32" y="79" font-family="DejaVu Sans,Arial,sans-serif" font-size="33" font-weight="bold" fill="#f4f7fa">BS IITJ Community Bot</text>
+<g fill="none" stroke="#9ad8c6" stroke-width="2" marker-end="url(#arr)">
+  <path d="M284 185H420"/>
+  <path d="M680 185H741V145H807"/>
+  <path d="M680 185H741V254H807"/>
+</g>
+<g fill="none" stroke="#d8ff63" stroke-width="2" class="trace">
+  <path d="M284 185H414"/><path d="M680 185H741V145H800"/><path d="M680 185H741V254H800"/>
+</g>
+<g stroke-width="1.5">
+ <rect x="32" y="130" width="252" height="110" rx="15" fill="#13252d" stroke="#48616e"/>
+ <rect x="420" y="121" width="260" height="128" rx="15" fill="#182b25" stroke="#d8ff63"/>
+ <rect x="807" y="104" width="261" height="82" rx="13" fill="#13252d" stroke="#48616e"/>
+ <rect x="807" y="214" width="261" height="81" rx="13" fill="#13252d" stroke="#48616e"/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#edf3f6" font-size="21" font-weight="bold">
+  <text x="55" y="169">Discord</text>
+  <text x="443" y="162" fill="#d8ff63">TypeScript core</text>
+  <text x="830" y="139">PostgreSQL</text>
+  <text x="830" y="249">React dashboard</text>
+</g>
+<g font-family="monospace" font-size="14" fill="#a3b7c3">
+  <text x="55" y="195">Slash commands</text>
+  <text x="55" y="217">Community interactions</text>
+  <text x="443" y="188">Modules • services</text>
+  <text x="443" y="210">Validation • permissions</text>
+  <text x="830" y="163">Migrations &amp; records</text>
+  <text x="830" y="273">OAuth2 • configuration</text>
+</g>
+<path d="M32 319H1068" stroke="#93a7b7" stroke-opacity=".2"/>
+<g font-family="monospace" font-size="14" fill="#a3b7c3"><text x="32" y="308">Academic resources • community management • automation</text><text x="1068" y="308" text-anchor="end" fill="#d8ff63">MIT LICENSE</text></g>
+</svg>
