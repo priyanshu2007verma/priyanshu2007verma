@@ -1,18 +1,9 @@
 <div align="center">
 
-```
-████  ████  █████  █   █   ███   █   █  ████  █   █  █   █
-█   █ █   █   █     █ █   █   █  ██  █  █     █   █  █   █
-████  ████    █      █    █████  █ █ █  ████  █████  █   █
-█     █  █    █      █    █   █  █  ██     █  █   █  █   █
-█     █   █ █████    █    █   █  █   █  ████  █   █   ███
-
-█   █  █████  ████   █   █   ███
-█   █  █      █   █  ██ ██  █   █
-█   █  ████   ████   █ █ █  █████
- █ █   █      █  █   █   █  █   █
-  █    █████  █   █  █   █  █   █
-```
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/boot-sequence-static.svg" />
+  <img src="./assets/profile/boot-sequence.gif" width="100%" alt="Animated green terminal profile of Priyanshu Verma: AI and data science student, software developer and builder." />
+</picture>
 
 # Hey, I'm Priyanshu.
 
@@ -42,6 +33,11 @@ MINDSET    Learn → Build → Break → Fix → Ship → Repeat
 I'm a student interested in artificial intelligence, data science and software engineering. I enjoy turning ideas into functioning projects, understanding how things work under the hood, and constantly improving my technical skills.
 
 ## > current_focus
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/build-loop-static.svg" />
+  <img src="./assets/profile/build-loop.gif" width="100%" alt="Learn, build, break, fix, ship, and repeat — animated development cycle." />
+</picture>
 
 ```text
 [ + ] Artificial Intelligence & Machine Learning
@@ -158,7 +154,20 @@ Exploring Python, SQL, analytics, data visualization and extracting useful insig
   <sub><a href="https://github.com/priyanshu2007verma">View the native contribution calendar on GitHub</a> if a live widget is unavailable.</sub>
 </div>
 
+## > public_event_feed
+
+<a href="https://github.com/priyanshu2007verma?tab=overview">
+  <img src="./assets/profile/activity-ticker.svg" width="100%" alt="Recent public GitHub repository activity" />
+</a>
+
+<sub>Updated periodically by the optional profile workflow. Public events only; the feed may be delayed. No private repository data or commit messages are included.</sub>
+
 ## > roadmap --2026-to-2030
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/roadmap-static.svg" />
+  <img src="./assets/profile/roadmap.gif" width="100%" alt="Animated overview of learning milestones for 2026 through 2030; these are goals, not achievements." />
+</picture>
 
 ```text
 2026  ─── Build strong fundamentals
@@ -210,5 +219,24 @@ priyanshu@github:~$ ./build.sh
 <div align="center">
 
 **Building. Learning. Experimenting. Improving.**
+
+<details>
+<summary>Text-only terminal identity</summary>
+
+```
+████  ████  █████  █   █   ███   █   █  ████  █   █  █   █
+█   █ █   █   █     █ █   █   █  ██  █  █     █   █  █   █
+████  ████    █      █    █████  █ █ █  ████  █████  █   █
+█     █  █    █      █    █   █  █  ██     █  █   █  █   █
+█     █   █ █████    █    █   █  █   █  ████  █   █   ███
+
+█   █  █████  ████   █   █   ███
+█   █  █      █   █  ██ ██  █   █
+█   █  ████   ████   █ █ █  █████
+ █ █   █      █  █   █   █  █   █
+  █    █████  █   █  █   █  █   █
+```
+
+</details>
 
 </div>
