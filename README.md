@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-hero.svg" alt="Priyanshu Verma — AI, data science and software development. Build things that matter." width="100%" />
+  <img src="./profile-hero.svg" alt="Priyanshu Verma — AI, data science and software development. Build things that matter." width="100%" />
 </div>
 
 ## Hey, I'm Priyanshu.
@@ -14,7 +14,7 @@ LEARN  →  BUILD  →  BREAK  →  FIX  →  SHIP  →  REPEAT
 
 ## Selected work
 
-[![BS IITJ Community Bot system overview](./assets/community-system.svg)](https://github.com/priyanshu2007verma/bs-iitj-unofficial-bot)
+[![BS IITJ Community Bot system overview](./community-system.svg)](https://github.com/priyanshu2007verma/bs-iitj-unofficial-bot)
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
